@@ -1,0 +1,3551 @@
+PREFIX dcat:    <http://www.w3.org/ns/dcat#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX nucl:    <https://si-digital-framework.org/nuclides/>
+PREFIX owl:     <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX sc:      <https://si-digital-framework.org/kcdb-sc#>
+PREFIX si:      <https://si-digital-framework.org/SI#>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX voaf:    <http://purl.org/vocommons/voaf#>
+PREFIX xref:    <https://si-digital-framework.org/kcdb-sc/ExternalReferences#>
+PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
+
+# OWL Ontology
+<https://si-digital-framework.org/nuclides>
+        rdf:type       owl:Ontology;
+        dcterms:title  "Radionuclide reference"@en;
+        <http://www.w3.org/ns/prov#generatedAtTime>
+                "2024-09-18T10:00:00Z"^^xsd:dateTime .
+
+# OWL Individuals
+# actinium-225
+nucl:Ac-225  rdf:type       sc:Nuclide;
+        rdfs:label          "actinium-225"@en-GB , "actinium-225"@en-US , "Ac-225";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4060124";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "167045";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "QQINRWTZWGJFDB-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ac/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[225Ac]"
+                            ] .
+
+# actinium-228
+nucl:Ac-228  rdf:type       sc:Nuclide;
+        rdfs:label          "actinium-228"@en-GB , "actinium-228"@en-US , "Ac-228";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4060122";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105063";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "QQINRWTZWGJFDB-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ac/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[228Ac]"
+                            ] .
+
+# silver-109m
+nucl:Ag-109m  rdf:type      sc:Nuclide;
+        rdfs:label          "silver-109m"@en-GB , "silver-109m"@en-US , "Ag-109m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881218";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[109mAg]"
+                            ] .
+
+# silver-110
+nucl:Ag-110  rdf:type       sc:Nuclide;
+        rdfs:label          "silver-110"@en-GB , "silver-110"@en-US , "Ag-110";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881219";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104828";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "BQCADISMDOOEFD-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ag/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[110Ag]"
+                            ] .
+
+# silver-110m
+nucl:Ag-110m  rdf:type      sc:Nuclide;
+        rdfs:label          "silver-110m"@en-US , "Ag-110m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[110mAg]"
+                            ] .
+
+# silver-111
+nucl:Ag-111  rdf:type       sc:Nuclide;
+        rdfs:label          "silver-111"@en-GB , "silver-111"@en-US , "Ag-111";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881223";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161148";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "BQCADISMDOOEFD-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ag/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[111Ag]"
+                            ] .
+
+# aluminium-26
+nucl:Al-26  rdf:type        sc:Nuclide;
+        rdfs:label          "aluminium-26"@en-GB , "aluminum-26"@en-US , "Al-26";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1985521";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335837";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "XAGFODPZIPBFFR-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Al/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[26Al]"
+                            ] .
+
+# americium-241
+nucl:Am-241  rdf:type       sc:Nuclide;
+        rdfs:label          "americium-241"@en-GB , "americium-241"@en-US , "Am-241";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q7885334";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104726";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "LXQXZNRPTYVCNG-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Am/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[241Am]"
+                            ] .
+
+# americium-243
+nucl:Am-243  rdf:type       sc:Nuclide;
+        rdfs:label          "americium-243"@en-GB , "americium-243"@en-US , "Am-243";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845594";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105139";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "LXQXZNRPTYVCNG-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Am/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[243Am]"
+                            ] .
+
+# argon-37
+nucl:Ar-37  rdf:type        sc:Nuclide;
+        rdfs:label          "argon-37"@en-GB , "argon-37"@en-US , "Ar-37";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4514598";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "44154977";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "XKRFYHLGVUSROY-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ar/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[37Ar]"
+                            ] .
+
+# argon-41
+nucl:Ar-41  rdf:type        sc:Nuclide;
+        rdfs:label          "argon-41"@en-GB , "argon-41"@en-US , "Ar-41";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q13430431";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "114788";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "XKRFYHLGVUSROY-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ar/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[41Ar]"
+                            ] .
+
+# arsenic-76
+nucl:As-76  rdf:type        sc:Nuclide;
+        rdfs:label          "arsenic-76"@en-GB , "arsenic-76"@en-US , "As-76";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2070638";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335804";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "RQNWIZPPADIBDY-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/As/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[76As]"
+                            ] .
+
+# gold-195
+nucl:Au-195  rdf:type       sc:Nuclide;
+        rdfs:label          "gold-195"@en-GB , "gold-195"@en-US , "Au-195";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883167";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "178185";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PCHJSUWPFVWCPO-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Au/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[195Au]"
+                            ] .
+
+# gold-198
+nucl:Au-198  rdf:type       sc:Nuclide;
+        rdfs:label          "gold-198"@en-GB , "gold-198"@en-US , "Au-198";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883176";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "66274";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PCHJSUWPFVWCPO-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Au/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[198Au]"
+                            ] .
+
+# gold-199
+nucl:Au-199  rdf:type       sc:Nuclide;
+        rdfs:label          "gold-199"@en-GB , "gold-199"@en-US , "Au-199";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883179";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "167085";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PCHJSUWPFVWCPO-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Au/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[199Au]"
+                            ] .
+
+# barium-133
+nucl:Ba-133  rdf:type       sc:Nuclide;
+        rdfs:label          "barium-133"@en-GB , "barium-133"@en-US , "Ba-133";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881721";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5491664";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "DSAJWYNOEDNPEQ-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ba/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[133Ba]"
+                            ] .
+
+# barium-137m
+nucl:Ba-137m  rdf:type      sc:Nuclide;
+        rdfs:label          "barium-137m"@en-US , "Ba-137m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[137mBa]"
+                            ] .
+
+# barium-140
+nucl:Ba-140  rdf:type       sc:Nuclide;
+        rdfs:label          "barium-140"@en-GB , "barium-140"@en-US , "Ba-140";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881732";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335490";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "DSAJWYNOEDNPEQ-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ba/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[140Ba]"
+                            ] .
+
+# beryllium-7
+nucl:Be-7  rdf:type         sc:Nuclide;
+        rdfs:label          "beryllium-7"@en-GB , "beryllium-7"@en-US , "Be-7";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q14639071";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335489";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ATBAMAFKBVZNFJ-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Be/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[7Be]"
+                            ] .
+
+# bismuth-207
+nucl:Bi-207  rdf:type       sc:Nuclide;
+        rdfs:label          "bismuth-207"@en-GB , "bismuth-207"@en-US , "Bi-207";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18888187";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335818";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "JCXGWMGPZLAOME-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Bi/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[207Bi]"
+                            ] .
+
+# bromine-82
+nucl:Br-82  rdf:type        sc:Nuclide;
+        rdfs:label          "bromine-82"@en-GB , "bromine-82"@en-US , "Br-82";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18844809";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WKBOTKDWSSQWDR-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Br/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[82Br]"
+                            ] .
+
+# carbon-11
+nucl:C-11  rdf:type         sc:Nuclide;
+        rdfs:label          "carbon-11"@en-GB , "carbon-11"@en-US , "C-11";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1014081";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OKTJSMMVPCPJKN-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/C/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[11C]"
+                            ] .
+
+# carbon-14
+nucl:C-14  rdf:type         sc:Nuclide;
+        rdfs:label          "carbon-14"@en-GB , "carbon-14"@en-US , "C-14";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q840660";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OKTJSMMVPCPJKN-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/C/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[14C]"
+                            ] .
+
+# calcium-41
+nucl:Ca-41  rdf:type        sc:Nuclide;
+        rdfs:label          "calcium-41"@en-GB , "calcium-41"@en-US , "Ca-41";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1994101";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6337034";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYPRJOBELJOOCE-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ca/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[41Ca]"
+                            ] .
+
+# calcium-45
+nucl:Ca-45  rdf:type        sc:Nuclide;
+        rdfs:label          "calcium-45"@en-GB , "calcium-45"@en-US , "Ca-45";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18844832";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335493";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYPRJOBELJOOCE-BKFZFHPZSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ca/i1+5"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[45Ca]"
+                            ] .
+
+# calcium-47
+nucl:Ca-47  rdf:type        sc:Nuclide;
+        rdfs:label          "calcium-47"@en-GB , "calcium-47"@en-US , "Ca-47";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18844833";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335803";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYPRJOBELJOOCE-RKEGKUSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ca/i1+7"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[47Ca]"
+                            ] .
+
+# cadmium-109
+nucl:Cd-109  rdf:type       sc:Nuclide;
+        rdfs:label          "cadmium-109"@en-GB , "cadmium-109"@en-US , "Cd-109";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4419716";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104782";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "BDOSMKKIYDKNTQ-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cd/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[109Cd]"
+                            ] .
+
+# cerium-139
+nucl:Ce-139  rdf:type       sc:Nuclide;
+        rdfs:label          "cerium-139"@en-GB , "cerium-139"@en-US , "Ce-139";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2310267";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "166969";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GWXLDORMOJMVQZ-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ce/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[139Ce]"
+                            ] .
+
+# cerium-141
+nucl:Ce-141  rdf:type       sc:Nuclide;
+        rdfs:label          "cerium-141"@en-GB , "cerium-141"@en-US , "Ce-141";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2106848";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104814";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GWXLDORMOJMVQZ-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ce/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[141Ce]"
+                            ] .
+
+# cerium-144
+nucl:Ce-144  rdf:type       sc:Nuclide;
+        rdfs:label          "cerium-144"@en-GB , "cerium-144"@en-US , "Ce-144";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2610076";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "26874";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GWXLDORMOJMVQZ-RNFDNDRNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ce/i1+4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[144Ce]"
+                            ] .
+
+# chlorine-36
+nucl:Cl-36  rdf:type        sc:Nuclide;
+        rdfs:label          "chlorine-36"@en-GB , "chlorine-36"@en-US , "Cl-36";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2324121";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZAMOUSCENKQFHK-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cl/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[36Cl]"
+                            ] .
+
+# curium-242
+nucl:Cm-242  rdf:type       sc:Nuclide;
+        rdfs:label          "curium-242"@en-GB , "curium-242"@en-US , "Cm-242";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3007675";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "107637";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "NIWWFAAXEMMFMS-FTXFMUIASA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cm/i1-5"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[242Cm]"
+                            ] .
+
+# curium-243
+nucl:Cm-243  rdf:type       sc:Nuclide;
+        rdfs:label          "curium-243"@en-GB , "curium-243"@en-US , "Cm-243";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845613";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105155";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "NIWWFAAXEMMFMS-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cm/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[243Cm]"
+                            ] .
+
+# curium-244
+nucl:Cm-244  rdf:type       sc:Nuclide;
+        rdfs:label          "curium-244"@en-GB , "curium-244"@en-US , "Cm-244";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3007678";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104801";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "NIWWFAAXEMMFMS-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cm/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[244Cm]"
+                            ] .
+
+# cobalt-56
+nucl:Co-56  rdf:type        sc:Nuclide;
+        rdfs:label          "cobalt-56"@en-GB , "cobalt-56"@en-US , "Co-56";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18844853";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "166998";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GUTLYIVDDKVIGB-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Co/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[56Co]"
+                            ] .
+
+# cobalt-57
+nucl:Co-57  rdf:type        sc:Nuclide;
+        rdfs:label          "cobalt-57"@en-GB , "cobalt-57"@en-US , "Co-57";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18844854";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104851";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GUTLYIVDDKVIGB-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Co/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[57Co]"
+                            ] .
+
+# cobalt-58
+nucl:Co-58  rdf:type        sc:Nuclide;
+        rdfs:label          "cobalt-58"@en-GB , "cobalt-58"@en-US , "Co-58";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18844855";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104844";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GUTLYIVDDKVIGB-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Co/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[58Co]"
+                            ] .
+
+# cobalt-60
+nucl:Co-60  rdf:type        sc:Nuclide;
+        rdfs:label          "cobalt-60"@en-GB , "cobalt-60"@en-US , "Co-60";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q932960";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61492";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GUTLYIVDDKVIGB-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Co/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[60Co]"
+                            ] .
+
+# chromium-51
+nucl:Cr-51  rdf:type        sc:Nuclide;
+        rdfs:label          "chromium-51"@en-GB , "chromium-51"@en-US , "Cr-51";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1973151";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104786";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "VYZAMTAEIAYCRO-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cr/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[51Cr]"
+                            ] .
+
+# caesium-131
+nucl:Cs-131  rdf:type       sc:Nuclide;
+        rdfs:label          "caesium-131"@en-GB , "cesium-131"@en-US , "Cs-131";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2678495";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5492303";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "TVFDJXOCXUVLDH-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cs/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[131Cs]"
+                            ] .
+
+# caesium-134
+nucl:Cs-134  rdf:type       sc:Nuclide;
+        rdfs:label          "caesium-134"@en-GB , "cesium-134"@en-US , "Cs-134";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2285855";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335485";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "TVFDJXOCXUVLDH-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cs/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[134Cs]"
+                            ] .
+
+# caesium-137
+nucl:Cs-137  rdf:type       sc:Nuclide;
+        rdfs:label          "caesium-137"@en-GB , "cesium-137"@en-US , "Cs-137";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1154826";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5486527";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "TVFDJXOCXUVLDH-RNFDNDRNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cs/i1+4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[137Cs]"
+                            ] .
+
+# copper-64
+nucl:Cu-64  rdf:type        sc:Nuclide;
+        rdfs:label          "copper-64"@en-GB , "copper-64"@en-US , "Cu-64";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4847079";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105141";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "RYGMFSIKBFXOCR-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Cu/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[64Cu]"
+                            ] .
+
+# erbium-169
+nucl:Er-169  rdf:type       sc:Nuclide;
+        rdfs:label          "erbium-169"@en-GB , "erbium-169"@en-US , "Er-169";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q15874947";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161153";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "UYAHIZSMUZPPFV-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Er/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[169Er]"
+                            ] .
+
+# europium-152
+nucl:Eu-152  rdf:type       sc:Nuclide;
+        rdfs:label          "europium-152"@en-GB , "europium-152"@en-US , "Eu-152";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q13626302";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104907";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OGPBJKLSAFTDLK-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Eu/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[152Eu]"
+                            ] .
+
+# europium-154
+nucl:Eu-154  rdf:type       sc:Nuclide;
+        rdfs:label          "europium-154"@en-GB , "europium-154"@en-US , "Eu-154";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3521029";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105012";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OGPBJKLSAFTDLK-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Eu/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[154Eu]"
+                            ] .
+
+# europium-155
+nucl:Eu-155  rdf:type       sc:Nuclide;
+        rdfs:label          "europium-155"@en-GB , "europium-155"@en-US , "Eu-155";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3276623";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105088";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OGPBJKLSAFTDLK-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Eu/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[155Eu]"
+                            ] .
+
+# fluorine-18
+nucl:F-18  rdf:type         sc:Nuclide;
+        rdfs:label          "fluorine-18"@en-GB , "fluorine-18"@en-US , "F-18";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2031969";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "YCKRFDGAMUMZLT-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/F/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[18F]"
+                            ] .
+
+# iron-55
+nucl:Fe-55  rdf:type        sc:Nuclide;
+        rdfs:label          "iron-55"@en-GB , "iron-55"@en-US , "Fe-55";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2015910";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "26815";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "XEEYBQQBJWHFJM-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Fe/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[55Fe]"
+                            ] .
+
+# iron-59
+nucl:Fe-59  rdf:type        sc:Nuclide;
+        rdfs:label          "iron-59"@en-GB , "iron-59"@en-US , "Fe-59";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18844934";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104784";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "XEEYBQQBJWHFJM-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Fe/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[59Fe]"
+                            ] .
+
+# gallium-67
+nucl:Ga-67  rdf:type        sc:Nuclide;
+        rdfs:label          "gallium-67"@en-GB , "gallium-67"@en-US , "Ga-67";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2233805";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5464084";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GYHNNYVSQQEPJS-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ga/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[67Ga]"
+                            ] .
+
+# gallium-68
+nucl:Ga-68  rdf:type        sc:Nuclide;
+        rdfs:label          "gallium-68"@en-GB , "gallium-68"@en-US , "Ga-68";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2516934";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5488452";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GYHNNYVSQQEPJS-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ga/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[68Ga]"
+                            ] .
+
+# gadolinium-148
+nucl:Gd-148  rdf:type       sc:Nuclide;
+        rdfs:label          "gadolinium-148"@en-GB , "gadolinium-148"@en-US , "Gd-148";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18882142";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "9898866";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "UIWYJDYFSGRHKR-DBXDQKISSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Gd/i1-9"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[148Gd]"
+                            ] .
+
+# gadolinium-153
+nucl:Gd-153  rdf:type       sc:Nuclide;
+        rdfs:label          "gadolinium-153"@en-GB , "gadolinium-153"@en-US , "Gd-153";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2357049";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161049";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "UIWYJDYFSGRHKR-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Gd/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[153Gd]"
+                            ] .
+
+# germanium-68
+nucl:Ge-68  rdf:type        sc:Nuclide;
+        rdfs:label          "germanium-68"@en-GB , "germanium-68"@en-US , "Ge-68";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2256332";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6337084";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GNPVGFCGXDBREM-FTXFMUIASA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ge/i1-5"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[68Ge]"
+                            ] .
+
+# tritium
+nucl:H-3  rdf:type          sc:Nuclide;
+        rdfs:label          "tritium"@en-GB , "hydrogen-3"@en-US , "H-3";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q54389";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "YZCKVEUIGOORGS-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/H/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[3H]"
+                            ] .
+
+# mercury-197
+nucl:Hg-197  rdf:type       sc:Nuclide;
+        rdfs:label          "mercury-197"@en-GB , "mercury-197"@en-US , "Hg-197";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883231";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "166957";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "QSHDDOUJBYECFT-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Hg/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[197Hg]"
+                            ] .
+
+# mercury-203
+nucl:Hg-203  rdf:type       sc:Nuclide;
+        rdfs:label          "mercury-203"@en-GB , "mercury-203"@en-US , "Hg-203";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883240";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104771";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "QSHDDOUJBYECFT-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Hg/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[203Hg]"
+                            ] .
+
+# holmium-166
+nucl:Ho-166  rdf:type       sc:Nuclide;
+        rdfs:label          "holmium-166"@en-GB , "holmium-166"@en-US , "Ho-166";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q15876413";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161007";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "KJZYNXUDTRRSPN-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ho/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[166Ho]"
+                            ] .
+
+# holmium-166m
+nucl:Ho-166m  rdf:type      sc:Nuclide;
+        rdfs:label          "holmium-166m"@en-US , "Ho-166m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[166mHo]"
+                            ] .
+
+# iodine-123
+nucl:I-123  rdf:type        sc:Nuclide;
+        rdfs:label          "iodine-123"@en-GB , "iodine-123"@en-US , "I-123";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3801335";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZCYVEMRRCGMTRW-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/I/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[123I]"
+                            ] .
+
+# iodine-124
+nucl:I-124  rdf:type        sc:Nuclide;
+        rdfs:label          "iodine-124"@en-GB , "iodine-124"@en-US , "I-124";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2322324";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZCYVEMRRCGMTRW-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/I/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[124I]"
+                            ] .
+
+# iodine-125
+nucl:I-125  rdf:type        sc:Nuclide;
+        rdfs:label          "iodine-125"@en-GB , "iodine-125"@en-US , "I-125";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q6501879";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZCYVEMRRCGMTRW-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/I/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[125I]"
+                            ] .
+
+# iodine-129
+nucl:I-129  rdf:type        sc:Nuclide;
+        rdfs:label          "iodine-129"@en-GB , "iodine-129"@en-US , "I-129";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2515411";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZCYVEMRRCGMTRW-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/I/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[129I]"
+                            ] .
+
+# iodine-131
+nucl:I-131  rdf:type        sc:Nuclide;
+        rdfs:label          "iodine-131"@en-GB , "iodine-131"@en-US , "I-131";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q927316";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZCYVEMRRCGMTRW-RNFDNDRNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/I/i1+4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[131I]"
+                            ] .
+
+# indium-111
+nucl:In-111  rdf:type       sc:Nuclide;
+        rdfs:label          "indium-111"@en-GB , "indium-111"@en-US , "In-111";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q6025171";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5462099";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "APFVFJFRJDLVQX-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/In/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[111In]"
+                            ] .
+
+# indium-113m
+nucl:In-113m  rdf:type      sc:Nuclide;
+        rdfs:label          "indium-113m"@en-GB , "indium-113m"@en-US , "In-113m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881334";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[113mIn]"
+                            ] .
+
+# iridium-192
+nucl:Ir-192  rdf:type       sc:Nuclide;
+        rdfs:label          "iridium-192"@en-GB , "iridium-192"@en-US , "Ir-192";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883042";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "66373";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GKOZUEZYRPOHIO-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ir/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[192Ir]"
+                            ] .
+
+# potassium-40
+nucl:K-40  rdf:type         sc:Nuclide;
+        rdfs:label          "potassium-40"@en-GB , "potassium-40"@en-US , "K-40";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2251076";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6328542";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZLMJMSJWJFRBEC-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/K/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[40K]"
+                            ] .
+
+# potassium-42
+nucl:K-42  rdf:type         sc:Nuclide;
+        rdfs:label          "potassium-42"@en-GB , "potassium-42"@en-US , "K-42";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18878392";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "11607897";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZLMJMSJWJFRBEC-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/K/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[42K]"
+                            ] .
+
+# krypton-85
+nucl:Kr-85  rdf:type        sc:Nuclide;
+        rdfs:label          "krypton-85"@en-GB , "krypton-85"@en-US , "Kr-85";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2219142";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104816";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "DNNSSWSSYDEUBZ-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Kr/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[85Kr]"
+                            ] .
+
+# lanthanum-140
+nucl:La-140  rdf:type       sc:Nuclide;
+        rdfs:label          "lanthanum-140"@en-GB , "lanthanum-140"@en-US , "La-140";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881785";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104882";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "FZLIPJUXYLNCLC-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/La/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[140La]"
+                            ] .
+
+# lutetium-177
+nucl:Lu-177  rdf:type       sc:Nuclide;
+        rdfs:label          "lutetium-177"@en-GB , "lutetium-177"@en-US , "Lu-177";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18882670";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161046";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OHSVLFRHMCKCQY-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Lu/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[177Lu]"
+                            ] .
+
+# manganese-52
+nucl:Mn-52  rdf:type        sc:Nuclide;
+        rdfs:label          "manganese-52"@en-GB , "manganese-52"@en-US , "Mn-52";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845069";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "115131";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PWHULOQIROXLJO-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Mn/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[52Mn]"
+                            ] .
+
+# manganese-54
+nucl:Mn-54  rdf:type        sc:Nuclide;
+        rdfs:label          "manganese-54"@en-GB , "manganese-54"@en-US , "Mn-54";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845070";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104743";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PWHULOQIROXLJO-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Mn/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[54Mn]"
+                            ] .
+
+# manganese-56
+nucl:Mn-56  rdf:type        sc:Nuclide;
+        rdfs:label          "manganese-56"@en-GB , "manganese-56"@en-US , "Mn-56";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845071";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "114694";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PWHULOQIROXLJO-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Mn/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[56Mn]"
+                            ] .
+
+# molybdenum-99
+nucl:Mo-99  rdf:type        sc:Nuclide;
+        rdfs:label          "molybdenum-99"@en-GB , "molybdenum-99"@en-US , "Mo-99";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2341055";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104976";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZOKXTWBITQBERF-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Mo/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[99Mo]"
+                            ] .
+
+# sodium-22
+nucl:Na-22  rdf:type        sc:Nuclide;
+        rdfs:label          "sodium-22"@en-GB , "sodium-22"@en-US , "Na-22";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1926858";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6328543";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "KEAYESYHFKHZAL-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Na/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[22Na]"
+                            ] .
+
+# sodium-24
+nucl:Na-24  rdf:type        sc:Nuclide;
+        rdfs:label          "sodium-24"@en-GB , "sodium-24"@en-US , "Na-24";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q13099323";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335498";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "KEAYESYHFKHZAL-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Na/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[24Na]"
+                            ] .
+
+# niobium-93m
+nucl:Nb-93m  rdf:type       sc:Nuclide;
+        rdfs:label          "niobium-93m"@en-GB , "niobium-93m"@en-US , "Nb-93m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18880517";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[93mNb]"
+                            ] .
+
+# niobium-94
+nucl:Nb-94  rdf:type        sc:Nuclide;
+        rdfs:label          "niobium-94"@en-GB , "niobium-94"@en-US , "Nb-94";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2159642";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "115134";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GUCVJGMIXFAOAE-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Nb/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[94Nb]"
+                            ] .
+
+# niobium-95
+nucl:Nb-95  rdf:type        sc:Nuclide;
+        rdfs:label          "niobium-95"@en-GB , "niobium-95"@en-US , "Nb-95";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845361";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104776";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GUCVJGMIXFAOAE-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Nb/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[95Nb]"
+                            ] .
+
+# nickel-63
+nucl:Ni-63  rdf:type        sc:Nuclide;
+        rdfs:label          "nickel-63"@en-GB , "nickel-63"@en-US , "Ni-63";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3339822";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104905";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PXHVJJICTQNCMI-RNFDNDRNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ni/i1+4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[63Ni]"
+                            ] .
+
+# neptunium-237
+nucl:Np-237  rdf:type       sc:Nuclide;
+        rdfs:label          "neptunium-237"@en-GB , "neptunium-237"@en-US , "Np-237";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q7885251";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104783";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "LFNLGNPSGWYGGD-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Np/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[237Np]"
+                            ] .
+
+# phosphorus-32
+nucl:P-32  rdf:type         sc:Nuclide;
+        rdfs:label          "phosphorus-32"@en-GB , "phosphorus-32"@en-US , "P-32";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2174657";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OAICVXFJPJFONN-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/P/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[32P]"
+                            ] .
+
+# phosphorus-33
+nucl:P-33  rdf:type         sc:Nuclide;
+        rdfs:label          "phosphorus-33"@en-GB , "phosphorus-33"@en-US , "P-33";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2721043";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OAICVXFJPJFONN-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/P/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[33P]"
+                            ] .
+
+# protactinium-231
+nucl:Pa-231  rdf:type       sc:Nuclide;
+        rdfs:label          "protactinium-231"@en-GB , "protactinium-231"@en-US , "Pa-231";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845514";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105147";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "XLROVYAPLOFLNU-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pa/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[231Pa]"
+                            ] .
+
+# protactinium-233
+nucl:Pa-233  rdf:type       sc:Nuclide;
+        rdfs:label          "protactinium-233"@en-GB , "protactinium-233"@en-US , "Pa-233";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845516";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "115129";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "XLROVYAPLOFLNU-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pa/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[233Pa]"
+                            ] .
+
+# lead-203
+nucl:Pb-203  rdf:type       sc:Nuclide;
+        rdfs:label          "lead-203"@en-GB , "lead-203"@en-US , "Pb-203";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883424";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335610";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WABPQHHGFIMREM-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pb/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[203Pb]"
+                            ] .
+
+# lead-210
+nucl:Pb-210  rdf:type       sc:Nuclide;
+        rdfs:label          "lead-210"@en-GB , "lead-210"@en-US , "Pb-210";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18888057";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6328175";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WABPQHHGFIMREM-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pb/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[210Pb]"
+                            ] .
+
+# promethium-147
+nucl:Pm-147  rdf:type       sc:Nuclide;
+        rdfs:label          "promethium-147"@en-GB , "promethium-147"@en-US , "Pm-147";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2284128";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104906";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "VQMWBBYLQSCNPO-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pm/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[147Pm]"
+                            ] .
+
+# polonium-208
+nucl:Po-208  rdf:type       sc:Nuclide;
+        rdfs:label          "polonium-208"@en-GB , "polonium-208"@en-US , "Po-208";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18888355";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "24755506";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "HZEBHPIOVYHPMT-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Po/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[208Po]"
+                            ] .
+
+# polonium-209
+nucl:Po-209  rdf:type       sc:Nuclide;
+        rdfs:label          "polonium-209"@en-GB , "polonium-209"@en-US , "Po-209";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q13099316";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "24755505";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "HZEBHPIOVYHPMT-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Po/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[209Po]"
+                            ] .
+
+# polonium-210
+nucl:Po-210  rdf:type       sc:Nuclide;
+        rdfs:label          "polonium-210"@en-GB , "polonium-210"@en-US , "Po-210";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3395430";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6328544";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "HZEBHPIOVYHPMT-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Po/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[210Po]"
+                            ] .
+
+# praseodymium-144
+nucl:Pr-144  rdf:type       sc:Nuclide;
+        rdfs:label          "praseodymium-144"@en-GB , "praseodymium-144"@en-US , "Pr-144";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4568887";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105157";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PUDIUYLPXJFUGB-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pr/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[144Pr]"
+                            ] .
+
+# plutonium-238
+nucl:Pu-238  rdf:type       sc:Nuclide;
+        rdfs:label          "plutonium-238"@en-GB , "plutonium-238"@en-US , "Pu-238";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2663606";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61709";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYEHPCDNVJXUIW-VENIDDJXSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pu/i1-6"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[238Pu]"
+                            ] .
+
+# plutonium-239
+nucl:Pu-239  rdf:type       sc:Nuclide;
+        rdfs:label          "plutonium-239"@en-GB , "plutonium-239"@en-US , "Pu-239";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1141329";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61782";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYEHPCDNVJXUIW-FTXFMUIASA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pu/i1-5"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[239Pu]"
+                            ] .
+
+# plutonium-240
+nucl:Pu-240  rdf:type       sc:Nuclide;
+        rdfs:label          "plutonium-240"@en-GB , "plutonium-240"@en-US , "Pu-240";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2330653";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104728";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYEHPCDNVJXUIW-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pu/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[240Pu]"
+                            ] .
+
+# plutonium-241
+nucl:Pu-241  rdf:type       sc:Nuclide;
+        rdfs:label          "plutonium-241"@en-GB , "plutonium-241"@en-US , "Pu-241";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q7205705";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104854";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYEHPCDNVJXUIW-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pu/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[241Pu]"
+                            ] .
+
+# plutonium-242
+nucl:Pu-242  rdf:type       sc:Nuclide;
+        rdfs:label          "plutonium-242"@en-GB , "plutonium-242"@en-US , "Pu-242";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q7205708";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "107659";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "OYEHPCDNVJXUIW-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Pu/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[242Pu]"
+                            ] .
+
+# radium-223
+nucl:Ra-223  rdf:type       sc:Nuclide;
+        rdfs:label          "radium-223"@en-GB , "radium-223"@en-US , "Ra-223";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18888805";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335825";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "HCWPIIXVSYCSAN-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ra/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[223Ra]"
+                            ] .
+
+# radium-226
+nucl:Ra-226  rdf:type       sc:Nuclide;
+        rdfs:label          "radium-226"@en-GB , "radium-226"@en-US , "Ra-226";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4387321";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "9877911";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "HCWPIIXVSYCSAN-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ra/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[226Ra]"
+                            ] .
+
+# radium-228
+nucl:Ra-228  rdf:type       sc:Nuclide;
+        rdfs:label          "radium-228"@en-GB , "radium-228"@en-US , "Ra-228";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4387322";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6328553";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "HCWPIIXVSYCSAN-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ra/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[228Ra]"
+                            ] .
+
+# rubidium-86
+nucl:Rb-86  rdf:type        sc:Nuclide;
+        rdfs:label          "rubidium-86"@en-GB , "rubidium-86"@en-US , "Rb-86";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2142068";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335499";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "IGLNJRXAVVLDKE-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Rb/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[86Rb]"
+                            ] .
+
+# rhenium-186
+nucl:Re-186  rdf:type       sc:Nuclide;
+        rdfs:label          "rhenium-186"@en-GB , "rhenium-186"@en-US , "Re-186";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18882928";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161105";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WUAPFZMCVAUBPE-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Re/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[186Re]"
+                            ] .
+
+# rhenium-188
+nucl:Re-188  rdf:type       sc:Nuclide;
+        rdfs:label          "rhenium-188"@en-GB , "rhenium-188"@en-US , "Re-188";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18882931";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "167082";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WUAPFZMCVAUBPE-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Re/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[188Re]"
+                            ] .
+
+# rhodium-103m
+nucl:Rh-103m  rdf:type      sc:Nuclide;
+        rdfs:label          "rhodium-103m"@en-GB , "rhodium-103m"@en-US , "Rh-103m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881070";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[103mRh]"
+                            ] .
+
+# rhodium-106
+nucl:Rh-106  rdf:type       sc:Nuclide;
+        rdfs:label          "rhodium-106"@en-GB , "rhodium-106"@en-US , "Rh-106";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881078";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105129";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "MHOVAHRLVXNVSD-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Rh/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[106Rh]"
+                            ] .
+
+# radon-222
+nucl:Rn-222  rdf:type       sc:Nuclide;
+        rdfs:label          "radon-222"@en-GB , "radon-222"@en-US , "Rn-222";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4387827";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61773";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "SYUHGPGVQRZVTB-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Rn/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[222Rn]"
+                            ] .
+
+# ruthenium-103
+nucl:Ru-103  rdf:type       sc:Nuclide;
+        rdfs:label          "ruthenium-103"@en-GB , "ruthenium-103"@en-US , "Ru-103";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2855890";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104749";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "KJTLSVCANCCWHF-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ru/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[103Ru]"
+                            ] .
+
+# ruthenium-106
+nucl:Ru-106  rdf:type       sc:Nuclide;
+        rdfs:label          "ruthenium-106"@en-GB , "ruthenium-106"@en-US , "Ru-106";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q5016017";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "26359";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "KJTLSVCANCCWHF-BKFZFHPZSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ru/i1+5"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[106Ru]"
+                            ] .
+
+# sulfur-35
+nucl:S-35  rdf:type         sc:Nuclide;
+        rdfs:label          "sulfur-35"@en-GB , "sulfur-35"@en-US , "S-35";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2311880";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "NINIDFKCEFEMDL-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/S/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[35S]"
+                            ] .
+
+# antimony-124
+nucl:Sb-124  rdf:type       sc:Nuclide;
+        rdfs:label          "antimony-124"@en-GB , "antimony-124"@en-US , "Sb-124";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2592916";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335510";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WATWJIUSRGPENY-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sb/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[124Sb]"
+                            ] .
+
+# antimony-125
+nucl:Sb-125  rdf:type       sc:Nuclide;
+        rdfs:label          "antimony-125"@en-GB , "antimony-125"@en-US , "Sb-125";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2846295";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335317";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WATWJIUSRGPENY-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sb/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[125Sb]"
+                            ] .
+
+# scandium-46
+nucl:Sc-46  rdf:type        sc:Nuclide;
+        rdfs:label          "scandium-46"@en-GB , "scandium-46"@en-US , "Sc-46";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1933984";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "107673";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "SIXSYDAISGFNSX-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sc/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[46Sc]"
+                            ] .
+
+# scandium-47
+nucl:Sc-47  rdf:type        sc:Nuclide;
+        rdfs:label          "scandium-47"@en-US , "Sc-47";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161063";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "SIXSYDAISGFNSX-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sc/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[47Sc]"
+                            ] .
+
+# selenium-75
+nucl:Se-75  rdf:type        sc:Nuclide;
+        rdfs:label          "selenium-75"@en-GB , "selenium-75"@en-US , "Se-75";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2746539";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6328176";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "BUGBHKTXTAQXES-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Se/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[75Se]"
+                            ] .
+
+# samarium-151
+nucl:Sm-151  rdf:type       sc:Nuclide;
+        rdfs:label          "samarium-151"@en-GB , "samarium-151"@en-US , "Sm-151";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q3426628";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "114939";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "KZUNJOHGWZRPMI-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sm/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[151Sm]"
+                            ] .
+
+# samarium-153
+nucl:Sm-153  rdf:type       sc:Nuclide;
+        rdfs:label          "samarium-153"@en-GB , "samarium-153"@en-US , "Sm-153";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1878279";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "114941";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "KZUNJOHGWZRPMI-AKLPVKDBSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sm/i1+3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[153Sm]"
+                            ] .
+
+# tin-113
+nucl:Sn-113  rdf:type       sc:Nuclide;
+        rdfs:label          "tin-113"@en-GB , "tin-113"@en-US , "Sn-113";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2496752";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335514";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ATJFFYVFTNAWJD-VENIDDJXSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sn/i1-6"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[113Sn]"
+                            ] .
+
+# strontium-85
+nucl:Sr-85  rdf:type        sc:Nuclide;
+        rdfs:label          "strontium-85"@en-GB , "strontium-85"@en-US , "Sr-85";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845269";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5464271";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "CIOAGBVUUVVLOB-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sr/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[85Sr]"
+                            ] .
+
+# strontium-87m
+nucl:Sr-87m  rdf:type       sc:Nuclide;
+        rdfs:label          "strontium-87m"@en-GB , "strontium-87m"@en-US , "Sr-87m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18880445";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[87mSr]"
+                            ] .
+
+# strontium-89
+nucl:Sr-89  rdf:type        sc:Nuclide;
+        rdfs:label          "strontium-89"@en-GB , "strontium-89"@en-US , "Sr-89";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2404445";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5388880";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "CIOAGBVUUVVLOB-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sr/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[89Sr]"
+                            ] .
+
+# strontium-90
+nucl:Sr-90  rdf:type        sc:Nuclide;
+        rdfs:label          "strontium-90"@en-GB , "strontium-90"@en-US , "Sr-90";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q544529";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5486204";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "CIOAGBVUUVVLOB-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Sr/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[90Sr]"
+                            ] .
+
+# tantalum-182
+nucl:Ta-182  rdf:type       sc:Nuclide;
+        rdfs:label          "tantalum-182"@en-GB , "tantalum-182"@en-US , "Ta-182";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18882806";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161013";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GUVRBAGPIYLISA-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Ta/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[182Ta]"
+                            ] .
+
+# terbium-160
+nucl:Tb-160  rdf:type       sc:Nuclide;
+        rdfs:label          "terbium-160"@en-GB , "terbium-160"@en-US , "Tb-160";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2346660";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161008";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GZCRRIHWUXGPOV-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tb/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[160Tb]"
+                            ] .
+
+# terbium-161
+nucl:Tb-161  rdf:type       sc:Nuclide;
+        rdfs:label          "terbium-161"@en-GB , "terbium-161"@en-US , "Tb-161";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2536228";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "177426";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GZCRRIHWUXGPOV-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tb/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[161Tb]"
+                            ] .
+
+# technetium-95
+nucl:Tc-95  rdf:type        sc:Nuclide;
+        rdfs:label          "technetium-95"@en-GB , "technetium-95"@en-US , "Tc-95";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845428";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "9793700";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GKLVYJBZJHMRIY-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tc/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[95Tc]"
+                            ] .
+
+# technetium-95m
+nucl:Tc-95m  rdf:type       sc:Nuclide;
+        rdfs:label          "technetium-95m"@en-GB , "technetium-95m"@en-US , "Tc-95m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18880994";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[95mTc]"
+                            ] .
+
+# technetium-99
+nucl:Tc-99  rdf:type        sc:Nuclide;
+        rdfs:label          "technetium-99"@en-GB , "technetium-99"@en-US , "Tc-99";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1961418";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "26476";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "GKLVYJBZJHMRIY-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tc/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[99Tc]"
+                            ] .
+
+# technetium-99m
+nucl:Tc-99m  rdf:type       sc:Nuclide;
+        rdfs:label          "technetium-99m"@en-GB , "technetium-99m"@en-US , "Tc-99m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2373354";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[99mTc]"
+                            ] .
+
+# tellurium-123m
+nucl:Te-123m  rdf:type      sc:Nuclide;
+        rdfs:label          "tellurium-123m"@en-GB , "tellurium-123m"@en-US , "Te-123m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881565";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[123mTe]"
+                            ] .
+
+# tellurium-132
+nucl:Te-132  rdf:type       sc:Nuclide;
+        rdfs:label          "tellurium-132"@en-GB , "tellurium-132"@en-US , "Te-132";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881575";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6336614";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "PORWMNRCUJJQNO-RNFDNDRNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Te/i1+4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[132Te]"
+                            ] .
+
+# thorium-228
+nucl:Th-228  rdf:type       sc:Nuclide;
+        rdfs:label          "thorium-228"@en-GB , "thorium-228"@en-US , "Th-228";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q4819715";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61724";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZSLUVFAKFWKJRC-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Th/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[228Th]"
+                            ] .
+
+# thorium-229
+nucl:Th-229  rdf:type       sc:Nuclide;
+        rdfs:label          "thorium-229"@en-GB , "thorium-229"@en-US , "Th-229";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q15831435";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "167312";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZSLUVFAKFWKJRC-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Th/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[229Th]"
+                            ] .
+
+# thorium-230
+nucl:Th-230  rdf:type       sc:Nuclide;
+        rdfs:label          "thorium-230"@en-GB , "thorium-230"@en-US , "Th-230";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q14755481";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61723";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZSLUVFAKFWKJRC-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Th/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[230Th]"
+                            ] .
+
+# thorium-232
+nucl:Th-232  rdf:type       sc:Nuclide;
+        rdfs:label          "thorium-232"@en-GB , "thorium-232"@en-US , "Th-232";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q7885290";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "11817119";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "ZSLUVFAKFWKJRC-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Th/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[232Th]"
+                            ] .
+
+# thallium-201
+nucl:Tl-201  rdf:type       sc:Nuclide;
+        rdfs:label          "thallium-201"@en-GB , "thallium-201"@en-US , "Tl-201";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883323";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "5461982";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "BKVIYDNLLOSFOA-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tl/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[201Tl]"
+                            ] .
+
+# thallium-202
+nucl:Tl-202  rdf:type       sc:Nuclide;
+        rdfs:label          "thallium-202"@en-GB , "thallium-202"@en-US , "Tl-202";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883325";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6337071";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "BKVIYDNLLOSFOA-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tl/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[202Tl]"
+                            ] .
+
+# thallium-204
+nucl:Tl-204  rdf:type       sc:Nuclide;
+        rdfs:label          "thallium-204"@en-GB , "thallium-204"@en-US , "Tl-204";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18883329";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "6335516";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "BKVIYDNLLOSFOA-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tl/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[204Tl]"
+                            ] .
+
+# thulium-170
+nucl:Tm-170  rdf:type       sc:Nuclide;
+        rdfs:label          "thulium-170"@en-GB , "thulium-170"@en-US , "Tm-170";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q15882886";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161009";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "FRNOGLGSGLTDKL-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Tm/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[170Tm]"
+                            ] .
+
+# uranium-232
+nucl:U-232  rdf:type        sc:Nuclide;
+        rdfs:label          "uranium-232"@en-GB , "uranium-232"@en-US , "U-232";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2077677";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105163";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "JFALSRSLKYAFGM-VENIDDJXSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/U/i1-6"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[232U]"
+                            ] .
+
+# uranium-233
+nucl:U-233  rdf:type        sc:Nuclide;
+        rdfs:label          "uranium-233"@en-GB , "uranium-233"@en-US , "U-233";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2668919";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61707";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "JFALSRSLKYAFGM-FTXFMUIASA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/U/i1-5"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[233U]"
+                            ] .
+
+# uranium-234
+nucl:U-234  rdf:type        sc:Nuclide;
+        rdfs:label          "uranium-234"@en-GB , "uranium-234"@en-US , "U-234";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2153640";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61704";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "JFALSRSLKYAFGM-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/U/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[234U]"
+                            ] .
+
+# uranium-235
+nucl:U-235  rdf:type        sc:Nuclide;
+        rdfs:label          "uranium-235"@en-GB , "uranium-235"@en-US , "U-235";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q848497";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "61784";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "JFALSRSLKYAFGM-OIOBTWANSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/U/i1-3"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[235U]"
+                            ] .
+
+# uranium-236
+nucl:U-236  rdf:type        sc:Nuclide;
+        rdfs:label          "uranium-236"@en-GB , "uranium-236"@en-US , "U-236";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q5955496";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105156";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "JFALSRSLKYAFGM-YPZZEJLDSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/U/i1-2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[236U]"
+                            ] .
+
+# uranium-238
+nucl:U-238  rdf:type        sc:Nuclide;
+        rdfs:label          "uranium-238"@en-GB , "uranium-238"@en-US , "U-238";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q1148503";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "9964722";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "JFALSRSLKYAFGM-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/U/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[238U]"
+                            ] .
+
+# tungsten-185
+nucl:W-185  rdf:type        sc:Nuclide;
+        rdfs:label          "tungsten-185"@en-GB , "tungsten-185"@en-US , "W-185";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18882869";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "161097";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "WFKWXMTUELFFGS-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/W/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[185W]"
+                            ] .
+
+# xenon-127
+nucl:Xe-127  rdf:type       sc:Nuclide;
+        rdfs:label          "xenon-127"@en-GB , "xenon-127"@en-US , "Xe-127";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2304361";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "166973";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "FHNFHKCVQCLJFQ-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Xe/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[127Xe]"
+                            ] .
+
+# xenon-131m
+nucl:Xe-131m  rdf:type      sc:Nuclide;
+        rdfs:label          "xenon-131m"@en-GB , "xenon-131m"@en-US , "Xe-131m";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18881627";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[131mXe]"
+                            ] .
+
+# xenon-133
+nucl:Xe-133  rdf:type       sc:Nuclide;
+        rdfs:label          "xenon-133"@en-GB , "xenon-133"@en-US , "Xe-133";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2451397";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "66376";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "FHNFHKCVQCLJFQ-NJFSPNSNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Xe/i1+2"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[133Xe]"
+                            ] .
+
+# yttrium-88
+nucl:Y-88  rdf:type         sc:Nuclide;
+        rdfs:label          "yttrium-88"@en-GB , "yttrium-88"@en-US , "Y-88";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845305";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105173";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "VWQVUPCCIRVNHF-BJUDXGSMSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Y/i1-1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[88Y]"
+                            ] .
+
+# yttrium-90
+nucl:Y-90  rdf:type         sc:Nuclide;
+        rdfs:label          "yttrium-90"@en-GB , "yttrium-90"@en-US , "Y-90";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q2650092";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "104760";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "VWQVUPCCIRVNHF-OUBTZVSYSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Y/i1+1"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[90Y]"
+                            ] .
+
+# ytterbium-169
+nucl:Yb-169  rdf:type       sc:Nuclide;
+        rdfs:label          "ytterbium-169"@en-GB , "ytterbium-169"@en-US , "Yb-169";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18882563";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "105164";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "NAWDYIZEMPQZHO-AHCXROLUSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Yb/i1-4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[169Yb]"
+                            ] .
+
+# zinc-65
+nucl:Zn-65  rdf:type        sc:Nuclide;
+        rdfs:label          "zinc-65"@en-GB , "zinc-65"@en-US , "Zn-65";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845220";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "91574";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "HCHKCACWOHOZIP-IGMARMGPSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Zn/i1+0"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[65Zn]"
+                            ] .
+
+# zirconium-95
+nucl:Zr-95  rdf:type        sc:Nuclide;
+        rdfs:label          "zirconium-95"@en-GB , "zirconium-95"@en-US , "Zr-95";
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "Q18845335";
+                              dcterms:isPartOf    xref:Wikidata
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:identifier  "91573";
+                              dcterms:isPartOf    xref:PUBCHEM
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHIKEY;
+                              dcterms:identifier  "QCWXUUIWCKQGHC-RNFDNDRNSA-N"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:IUPAC_INCHI;
+                              dcterms:identifier  "InChI=1S/Zr/i1+4"
+                            ];
+        dcterms:references  [ rdf:type            dcat:Resource;
+                              dcterms:conformsTo  xref:SMILES;
+                              dcterms:identifier  "[95Zr]"
+                            ] .
+
+
+
